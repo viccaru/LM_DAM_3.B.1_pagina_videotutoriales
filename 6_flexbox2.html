@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centrar elementos con Flexbox</title>
+    <style>
+        * { margin:0; }
+
+        header {
+            background-image: url("image.jpg");
+            background-size:cover;
+            height: 250px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items:center;
+        }
+        header h1, header h2 {
+            color: white;
+            text-align:center;
+        }
+        section#sec1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100px;
+            background-color: antiquewhite;
+        }
+        img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        section#sec2 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+            background-color: lightblue;
+        }
+        
+    </style>
+
+</head>
+<body>
+    <header>
+        <div>
+            <h1>Centrar elementos con Flexbox  </h1>
+            <h2>Leng. marcas y sist. gest. inf</h2>
+        </div>
+    </header>
+    <section id="sec1">
+        <p style="font-style: italic; ">Texto de prueba</p>
+    </section>
+    <section id="sec2">
+        <img src="image2.jpg">
+    </section>
+    <footer>
+        <p><a href="index.html" alt="lenguaje de marcas">Volver al índice</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introducción a Flexbox</title>
+    <style type="text/css">
+        section {
+            display: flex;
+            background-color:lightsteelblue;
+            border: 2px solid blue;
+            height: 150px;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            align-content: space-around;
+        }
+        article {
+            border: 1px solid lightslategray;
+            background-color: lightgray;
+            padding: 10px;
+            width: 35%;
+        }
+
+        /* muestra de alineación vertical para cada artículo
+        #arta { align-self:flex-start; }
+        #artb { align-self:flex-end; }
+        #artc { align-self: center; }
+        #artd { align-self:stretch; }
+        */
+    </style>
+</head>
+<body>
+    <h1>Introducción a Flexbox</h1>
+    <main>
+        <section>
+            <article id="arta">
+                Artículo A
+            </article>
+            <article id="artb">
+                Articulo B
+            </article>
+            <article id="artc">
+                Articulo C
+            </article>
+            <article id="artd">
+                Articulo D
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p><a href="index.html">Volver al índice</a></p>  
+    </footer>
+</body>
+</html>
