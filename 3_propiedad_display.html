@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propiedad Display: inline, block, none e inline-block</title>
+    <style>
+        body { margin: 0; }
+
+        #cabecera {
+            background-color: lightsalmon;
+            border-bottom: 5px solid red;
+            padding: 20px;
+            position: sticky;
+            top: 0px;
+            width: 100%;
+        }
+
+        /*uso del "display: block" para el enlace en el contenido */
+        #enlace {
+            display: block;
+            background-color: antiquewhite;
+        }
+        
+        /*uso del "display:none" para ocultar el objeto de prueba */
+        #objeto {
+            background-color: lightsteelblue;
+            width: 800px;
+            height: 50px;
+            display: none;
+        }
+
+        /*uso del "visibility:hidden" para ocultar el objeto de prueba, guardando el espacio */
+        #objeto2 {
+            background-color: lightsteelblue;
+            width: 800px;
+            height: 50px;
+            visibility: hidden;
+        }
+
+        /*uso del "display:inline-block" para el menú de navegación */
+        #menu ul {
+            background-color: red;
+            margin-top: 0;
+        }
+        #menu li {
+            display: inline-block;
+            width: 24%;
+            text-align: center;
+            color: white;
+            padding: 5px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <div id="cabecera">
+        <h1>Propiedad Display: inline, block, none e inline-block</h1>
+    </div>
+    <div id="menu">
+        <ul>
+            <li>Quienes somos</li>
+            <li>Qué hacemos</li>
+            <li>Nuestras sedes</li>
+            <li>Contáctanos</li>
+        </ul>
+    </div>
+
+    <h2> Quienes somos</h2>
+    <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vel amet recusandae molestias velit aliquam assumenda. Dolorem similique aspernatur, molestias delectus consectetur optio corrupti, commodi dolore porro saepe ipsum blanditiis vero.
+        Quia, sunt! Dolores consequatur, dolorem a accusamus delectus alias iusto deleniti aliquam ipsa dignissimos et praesentium voluptates neque animi tempore veritatis voluptatem optio, doloremque voluptatibus dolore numquam soluta. Esse, perferendis? <a id="enlace" href="index.html">visita nuestra web</a>
+        Totam nesciunt unde enim modi sequi facere minima, praesentium quisquam pariatur porro quo voluptates voluptas ab nisi eos nihil quas deserunt minus sunt expedita corporis adipisci. Tempora ea molestiae praesentium.
+        Minus optio sit, explicabo culpa eligendi hic molestiae? Dolores, nemo. Repellat quasi maxime pariatur impedit repudiandae aliquam dignissimos laborum corrupti iure accusamus facere distinctio quo ratione alias porro, nostrum iusto.
+        Quaerat reiciendis similique dolores vitae. Deserunt, nostrum dolore iusto ratione odio neque pariatur error magni. Fuga, iure dolore tenetur fugiat error, cum aliquam doloribus suscipit eum quaerat delectus, laboriosam vero!
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab pariatur recusandae eaque perferendis voluptates quae atque. Aspernatur mollitia voluptatum cupiditate dicta, nobis sunt explicabo. Doloribus eum rerum fuga iure enim?
+        Voluptatum, pariatur distinctio labore quisquam, exercitationem iusto eligendi, necessitatibus repudiandae praesentium dolore corrupti. Optio provident officiis porro harum nisi vitae doloremque nobis repudiandae repellat facere. Autem, tempore hic! Suscipit, illum.
+        Laboriosam nemo culpa quasi provident saepe, quia mollitia cupiditate necessitatibus velit pariatur quam natus obcaecati non optio ducimus magnam. Qui ullam dolore laudantium animi perferendis quia aliquid rem dolorum quam.
+    </p>
+
+    <div id="objeto">
+        <h1>Objeto de prueba</h1>
+    </div>
+
+    <div id="objeto2">
+        <h1>Objeto de prueba</h1>
+    </div>
+
+    <p>
+        <a href="index.html">Volver al índice</a>
+    </p>
+</body>
+</html>
