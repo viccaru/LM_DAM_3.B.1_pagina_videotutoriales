@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bosco Business</title>
+    
+    <style>
+        /* Punto 0: opciones Generales */
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+        * { margin: 0px; 
+            box-sizing: border-box; }
+        body { font-family: "Oswald", sans-serif; }
+        
+        /* Punto 1: barra de navegación */
+        nav {
+            background-color: midnightblue;
+            font-family: arial, helvetica, sans-serif;
+            color: white;
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+        }
+        nav a { 
+            text-decoration: none; 
+            color: white;
+        }
+        nav a:hover {
+            color:coral;
+            font-weight:bold;
+            text-shadow: 1px 1px 1px white;
+        }
+
+        /* Punto 2: cabecera */
+        header {
+            background-image: url(/images/business.jpg);
+            background-size: cover;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Punto 3: capa titular */
+        .titular { 
+            text-align: center;
+            font-size: 1.2em; 
+        }
+
+        /* Punto 4: capa tipo section */
+        main section {
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Punto 5: clase título */
+        .titulo {
+            color: purple;
+            font-size: 0.9em;
+        }
+
+        /* Punto 6: imagen con radio */
+        main section img {
+            border-radius: 50%;
+        }
+
+        /* Punto 9: footer */
+        footer {
+            background-color:grey;
+            height: 100px;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="">Quienes somos</a>
+        <a href="">Consultoría</a>
+        <a href="">Diseño web</a>
+        <a href="">Dónde estamos</a>
+        <a href="">Contacto</a>
+    </nav>
+    <header>
+       <div class="titular">
+            <h1>Bosco Business</h1>
+            <h2>Tu puerta al futuro</h2>
+        </div>
+    </header>
+    <main>
+        <section>
+            <h2 class="titulo"> Lo dicen nuestros clientes </h2>
+
+            <img src="/images/chica.jpg" alt="cliente">
+            
+            <h4>Bosco Business es la solución para mi empresa</h4>
+            
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                Rerum incidunt, voluptatum dolorem ad illum est asperiores similique 
+                enim libero voluptatibus perspiciatis numquam blanditiis deserunt laudantium, 
+                nihil architecto debitis suscipit quibusdam.
+                Delectus unde ipsa eos est nobis! Magnam quod dolorum doloremque, 
+                reprehenderit nulla laudantium non ea quidem vel rem perspiciatis dignissimos, 
+                fugit deleniti magni! Pariatur cumque facere ad non, illum quae.
+            </p>
+
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Bosco Design S.L.</p>
+    </footer>
+</body>
+</html>
